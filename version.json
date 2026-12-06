@@ -1,0 +1,16 @@
+{
+  "version": "2.22.2",
+  "build": 59,
+  "date": "2026-12-02",
+  "date_ar": "2 ديسمبر 2026",
+  "size_mb": "27.1",
+  "size_bytes": 28399767,
+  "min_android": "8.0",
+  "sha256": "1e70474d27f4d3af0078333ed15f092f0935f4e3fe1fee3e5547492c41c0374a",
+  "notes": [
+    "أيقونات جديدة للمسبحة والنقاط والدعاء",
+    "التاريخ الهجري (أم القرى) مع إمكانية التعديل",
+    "إحصائيات الجزء والحزب والربع"
+  ],
+  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.22.2/wirdy-2.22.2.apk"
+}
