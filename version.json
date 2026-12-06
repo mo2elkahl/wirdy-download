@@ -1,18 +1,16 @@
 {
-  "version": "2.22.6",
-  "build": 63,
+  "version": "2.22.7",
+  "build": 64,
   "date": "2026-12-06",
   "date_ar": "6 ديسمبر 2026",
   "size_mb": "22.0",
   "size_bytes": 23080472,
   "min_android": "8.0",
-  "sha256": "231dc10ade28c8f45ae643418cc990ae1f1801b797d690314c835f184f57de01",
+  "sha256": "d18b2ac848b01d817da4f35dab6bffb777907940046177f6aad3cc50aa6441bd",
   "notes": [
-    "إرفاق صورة مع الاقتراح",
-    "رسالة «تم الإرسال بنجاح» وتفريغ الخانات",
-    "زر مشاركة التطبيق في الإعدادات",
-    "استقبال إشعارات التحديث",
-    "حجم أصغر"
+    "جرس إشعارات في الشاشة الرئيسية مع نقطة لما في جديد",
+    "شاشة «الإشعارات» بكل التنبيهات",
+    "الترحيب بقى في سطر واحد مهما كان الاسم"
   ],
-  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.22.6/wirdy-2.22.6.apk"
+  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.22.7/wirdy-2.22.7.apk"
 }
