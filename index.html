@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وردي: رفيقك لورد القرآن والأذكار</title>
+<meta name="description" content="وردي تطبيق مجاني لأندرويد يحجب المشتتات وقت وردك ويفتح مصحفك. تحميل مباشر.">
+<meta name="theme-color" content="#0f5a48">
+<style>
+html,body{margin:0;background:#fbf7ef}
+.wp { --g1:#0f5a48; --g2:#06362b; --gold:#d9b45a; --cream:#fbf7ef; --ink:#1d2b25; margin:0 auto; max-width:560px; background:var(--cream); color:var(--ink); font-family:'Lama','Noto Sans Arabic','IBM Plex Sans Arabic',system-ui,sans-serif; overflow:hidden; }
+.wp * { box-sizing:border-box; }
+.wp-hero { position:relative; text-align:center; padding:54px 22px 46px; color:#fff; background:linear-gradient(165deg,var(--g1),var(--g2)); overflow:hidden; border-radius:0 0 36px 36px; }
+.wp-orb { position:absolute; border-radius:50%; filter:blur(50px); opacity:.5; animation:wp-float 9s ease-in-out infinite; }
+.wp-orb1 { width:220px; height:220px; background:#1c8a6c; top:-60px; inset-inline-start:-60px; }
+.wp-orb2 { width:180px; height:180px; background:#a98b4a; bottom:-50px; inset-inline-end:-40px; animation-delay:-4s; opacity:.35; }
+.wp-pattern { position:absolute; inset:0; color:#ffffff14; pointer-events:none; }
+.wp-pattern svg { position:absolute; animation:wp-spin 60s linear infinite; }
+.wp-pattern svg:nth-child(1){ top:20px; inset-inline-end:-30px; } .wp-pattern svg:nth-child(2){ top:280px; inset-inline-start:10px; animation-direction:reverse; } .wp-pattern svg:nth-child(3){ bottom:-40px; inset-inline-end:30px; }
+.wp-icon { position:relative; width:104px; height:104px; margin:0 auto 16px; border-radius:28px; background:linear-gradient(145deg,#12705a,#0a3d31); border:1.5px solid #d9b45a88; color:var(--gold); display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 14px 34px #0006, inset 0 0 0 4px #ffffff0d;  }
+.wp-icon .wp-star { animation:wp-spin 24s linear infinite; position:absolute; opacity:.35; }
+.wp-icon b { position:relative; font-size:26px; }
+.wp-title { margin:0; font-size:46px; line-height:1.2; background:linear-gradient(100deg,#f6e3a8,#d9b45a 40%,#fff3c4 55%,#d9b45a 70%); background-size:220% 100%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:wp-shine 5s ease-in-out infinite; }
+.wp-tag { margin:6px 0 0; font-size:18px; color:#e9f1ec;  }
+.wp-sub { margin:10px auto 0; max-width:300px; font-size:14.5px; line-height:1.9; color:#bcd3c9;  }
+.wp-btn { position:relative; display:inline-flex; align-items:center; gap:10px; margin-top:26px; padding:15px 34px; border-radius:60px; background:linear-gradient(135deg,#f0d283,#d9b45a); color:#1c2a22; font-weight:700; font-size:18px; text-decoration:none; box-shadow:0 10px 28px #d9b45a55; animation:wp-pulse 2.8s 1.5s ease-in-out infinite; min-height:52px; }
+.wp-btn-i { display:inline-block; animation:wp-bob 1.8s ease-in-out infinite; }
+.wp-meta { margin:14px 0 0; font-size:12.5px; color:#9fbfb2;  }
+.wp-sec { padding:30px 20px 0; }
+.wp h2 { margin:0 0 14px; font-size:20px; color:var(--g1); display:flex; align-items:baseline; gap:10px; }
+.wp h2:before { content:""; width:9px; height:9px; background:var(--gold); transform:rotate(45deg); flex:none; align-self:center; }
+.wp h2 small { font-size:12.5px; color:#7a7468; font-weight:400; margin-inline-start:auto; }
+.wp-strip { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -20px; padding:4px 20px 14px; scrollbar-width:none; }
+.wp-strip::-webkit-scrollbar { display:none; }
+.wp-shot { flex:0 0 62%; max-width:250px; aspect-ratio:9/16; scroll-snap-align:center; border-radius:24px; border:2px dashed #0f5a4866; background:linear-gradient(110deg,#e6eee8 30%,#f4f8f4 50%,#e6eee8 70%); background-size:220% 100%; animation:wp-shimmer 3.4s linear infinite; display:flex; align-items:center; justify-content:center; text-align:center; color:var(--g1); font-size:14px; line-height:1.8; box-shadow:0 12px 26px #0f5a4822; }
+.wp-note { margin:6px 0 0; font-size:13.5px; line-height:1.9; color:#5e5a50; background:#f1ecdd; border-radius:14px; padding:12px 14px; }
+.wp-list { margin:0; padding:0; list-style:none; }
+.wp-list li { position:relative; padding:9px 24px 9px 0; font-size:15px; line-height:1.8; border-bottom:1px solid #eadfc9; }
+.wp-list li:before { content:"✦"; position:absolute; inset-inline-start:0; color:var(--gold); }
+.wp-banner { height:150px; border-radius:22px; background:linear-gradient(110deg,#e6eee8 30%,#f4f8f4 50%,#e6eee8 70%); background-size:220% 100%; animation:wp-shimmer 3.4s linear infinite; border:2px dashed #0f5a4866; display:flex; align-items:center; justify-content:center; color:var(--g1); font-size:14px; margin-bottom:14px; }
+.wp-p { font-size:15px; line-height:2; margin:0 0 14px; }
+.wp-feats { display:grid; gap:10px; }
+.wp-feat { display:flex; gap:14px; align-items:flex-start; background:#fff; border:1px solid #eadfc9; border-radius:18px; padding:14px; box-shadow:0 4px 14px #0f5a4810; }
+.wp-feat-i { flex:none; width:44px; height:44px; border-radius:14px; background:linear-gradient(145deg,#12705a,#0a3d31); display:flex; align-items:center; justify-content:center; font-size:17px; font-weight:700; color:var(--gold); }
+.wp-feat b { color:var(--g1); font-size:16px; } .wp-feat p { margin:2px 0 0; font-size:14px; line-height:1.8; color:#4b5750; }
+.wp-data { margin:0; } .wp-data div { display:flex; justify-content:space-between; gap:16px; padding:12px 2px; border-bottom:1px solid #eadfc9; font-size:15px; }
+.wp-data dt { color:#7a7468; } .wp-data dd { margin:0; color:var(--g1); font-weight:700; text-align:end; }
+.wp-clear { margin:30px 20px 0; padding:22px; border-radius:26px; color:#fff; background:linear-gradient(160deg,var(--g1),var(--g2)); }
+.wp-clear h2 { color:#fff; }
+.wp-clear-g { display:grid; grid-template-columns:1fr 1fr; gap:14px; font-size:15px; }
+.wp-clear-g i { font-style:normal; color:var(--gold); margin-inline-end:8px; }
+.wp-sup { display:flex; justify-content:space-between; align-items:center; background:#fff; border:1px solid #eadfc9; border-radius:18px; padding:16px; font-size:15px; color:var(--g1); }
+.wp-sup em { font-style:normal; background:#efe8d6; color:#7a7468; font-size:12px; padding:3px 12px; border-radius:14px; }
+.wp-empty { border:2px dashed #d9b45a88; border-radius:18px; padding:20px; text-align:center; color:#7a7468; font-size:14px; }
+.wp-foot { margin-top:34px; padding:28px 20px 34px; text-align:center; background:#f1ecdd; color:var(--g1); display:flex; flex-direction:column; align-items:center; gap:4px; }
+.wp-foot .wp-star { color:var(--gold); } .wp-foot b { font-size:20px; } .wp-foot span { font-size:14px; } .wp-foot small { color:#7a7468; margin-top:6px; }
+.wp-js .wp-rev { opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+.wp-js .wp-rev.wp-in { opacity:1; transform:none; }
+@keyframes wp-up { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:none} }
+@keyframes wp-pop { from{opacity:0;transform:scale(.6) rotate(-8deg)} to{opacity:1;transform:none} }
+@keyframes wp-spin { to{transform:rotate(360deg)} }
+@keyframes wp-float { 50%{transform:translate(18px,22px)} }
+@keyframes wp-shine { 0%,100%{background-position:100% 0} 50%{background-position:0 0} }
+@keyframes wp-pulse { 0%,100%{box-shadow:0 10px 28px #d9b45a55} 50%{box-shadow:0 10px 38px #d9b45aa0,0 0 0 8px #d9b45a22} }
+@keyframes wp-bob { 50%{transform:translateY(3px)} }
+@keyframes wp-shimmer { to{background-position:-220% 0} }
+@media (prefers-reduced-motion: reduce) { .wp *, .wp *:before { animation:none !important; transition:none !important; } .wp-rev { opacity:1; transform:none; } .wp-title { background-position:50% 0; } }
+
+
+.wp-js .wp-icon{animation:wp-pop .9s cubic-bezier(.2,.9,.3,1.2) both}
+.wp-js .wp-title{animation:wp-shine 5s ease-in-out infinite,wp-up .8s .1s both}.wp-js .wp-tag{animation:wp-up .8s .25s both}.wp-js .wp-sub{animation:wp-up .8s .4s both}.wp-js .wp-meta{animation:wp-up .8s .7s both}.wp-js .wp-btn{animation:wp-up .8s .55s both,wp-pulse 2.8s 1.5s ease-in-out infinite}
+
+.wp-btn[aria-disabled=true]{opacity:.6;pointer-events:none}
+</style></head><body>
+<div class="wp" id="wp">
+<section class="wp-hero">
+<div class="wp-orb wp-orb1"></div><div class="wp-orb wp-orb2"></div>
+<div class="wp-pattern" aria-hidden="true"><svg class="wp-star" width="120" height="120" viewBox="0 0 100 100" aria-hidden="true"><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3"/><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="9" fill="currentColor"/></svg><svg class="wp-star" width="80" height="80" viewBox="0 0 100 100" aria-hidden="true"><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3"/><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="9" fill="currentColor"/></svg><svg class="wp-star" width="150" height="150" viewBox="0 0 100 100" aria-hidden="true"><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3"/><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="9" fill="currentColor"/></svg></div>
+<div class="wp-icon"><svg class="wp-star" width="58" height="58" viewBox="0 0 100 100" aria-hidden="true"><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3"/><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="9" fill="currentColor"/></svg><b>وِردي</b></div>
+<h1 class="wp-title">وردي</h1>
+<p class="wp-tag">رفيقك لورد القرآن والأذكار</p>
+<p class="wp-sub">يحجب المشتتات وقت وردك، ويفتح لك المصحف الذي تختاره.</p>
+<a class="wp-btn" id="dl" href="https://github.com/mo2elkahl/wirdy-download/releases/download/v2.22.2/wirdy-2.22.2.apk"><span class="wp-btn-i">↓</span> تنزيل للأندرويد</a>
+<p class="wp-meta" id="meta">الإصدار 2.22.2 · مجاني · بدون إعلانات</p>
+</section>
+<section class="wp-sec wp-rev">
+<div class="wp-strip" tabindex="0" aria-label="لقطات من التطبيق"><div class="wp-shot"><span>صورة 1<br><small>1080×1920</small></span></div><div class="wp-shot"><span>صورة 2<br><small>1080×1920</small></span></div><div class="wp-shot"><span>صورة 3<br><small>1080×1920</small></span></div></div>
+<p class="wp-note">تحميل مباشر لملف APK لأندرويد. إن ظهر تحذير من المتصفح أو Play Protect، اسمح بالتثبيت من هذا المتصفح مرة واحدة.</p>
+</section>
+<section class="wp-sec wp-rev"><h2>ما الجديد <small id="wn-v">الإصدار 2.22.2</small></h2><ul class="wp-list" id="wn"></ul></section>
+<section class="wp-sec"><h2 class="wp-rev">لمحة عن التطبيق</h2>
+<div class="wp-banner wp-rev"><span>بانر التطبيق</span></div>
+<p class="wp-p wp-rev">وردي تطبيق مجاني يلزمك بورد القرآن اليومي: في وقت وردك يحجب التطبيقات المشتتة ويفتح لك المصحف الذي تختاره.</p>
+<div class="wp-feats"><div class="wp-feat wp-rev" style="transition-delay:0ms"><span class="wp-feat-i">1</span><div><b>الورد</b><p>تحدد وقت البداية والمدة، والوقت الزائد على المدة يُحسب نقاطًا.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:70ms"><span class="wp-feat-i">2</span><div><b>الحجب</b><p>يحجب التطبيقات التي تختارها وقت الورد بشاشة كاملة، ثم يفتح مصحفك.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:140ms"><span class="wp-feat-i">3</span><div><b>المصحف</b><p>اختر تطبيق القرآن الذي تحب، أو المصحف الورقي بمؤقت دائري.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:210ms"><span class="wp-feat-i">4</span><div><b>تسجيل القراءة</b><p>اختر السورة والآيات، ويحسب التطبيق الآيات والصفحات ويكمل من آخر موضع.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:0ms"><span class="wp-feat-i">5</span><div><b>التأجيل بالنقاط</b><p>أجّل الورد بالدقائق مقابل نقاطك، وتأجيل واحد يشمل كل التطبيقات المحجوبة.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:70ms"><span class="wp-feat-i">6</span><div><b>قراءة إضافية</b><p>اقرأ زيادة عن وردك، كل دقيقة بنقطة.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:140ms"><span class="wp-feat-i">7</span><div><b>الفوائت</b><p>فوائت القرآن والأذكار في مكان واحد، مع دمج الفوائت وقضائها دفعة واحدة.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:210ms"><span class="wp-feat-i">8</span><div><b>الأذكار الموظفة</b><p>أذكار الصباح والمساء وغيرها من حصن المسلم بمراجعها.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:0ms"><span class="wp-feat-i">9</span><div><b>الأذكار المطلقة</b><p>مسبحة وعدّاد للتسبيح والاستغفار والصلاة على النبي، بإحصائيات وأوسمة.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:70ms"><span class="wp-feat-i">10</span><div><b>العدّ بالصوت</b><p>عدّ الأذكار بصوتك من شاشة الحجب، ويحتاج اتصالًا بالإنترنت.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:140ms"><span class="wp-feat-i">11</span><div><b>عدّاد عائم وويدجت</b><p>مسبحة دائرية عائمة فوق التطبيقات، وويدجت على الشاشة الرئيسية.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:210ms"><span class="wp-feat-i">12</span><div><b>الدعاء</b><p>ورد دعاء بآدابه وأوقات الإجابة وجوامع الدعاء من القرآن والسنة.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:0ms"><span class="wp-feat-i">13</span><div><b>الإحصائيات</b><p>سلاسل وأوسمة ومنازل، واتجاه يومي، وما قرأته بالجزء والحزب والربع.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:70ms"><span class="wp-feat-i">14</span><div><b>التقارير الشهرية</b><p>تقرير بنهاية كل شهر هجري مع مقارنة بما قبله، تحفظه صورة وتشاركه.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:140ms"><span class="wp-feat-i">15</span><div><b>التاريخ الهجري</b><p>بتقويم أم القرى، مع تعديل يومًا بالزيادة أو النقص من الإعدادات.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:210ms"><span class="wp-feat-i">16</span><div><b>التنبيهات</b><p>تنبيه عند وقت الورد يفتحه مباشرة.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:0ms"><span class="wp-feat-i">17</span><div><b>الحساب والنسخ الاحتياطي</b><p>دخول بالبريد أو جوجل، ونسخة احتياطية سحابية تستعيد بها بياناتك.</p></div></div><div class="wp-feat wp-rev" style="transition-delay:70ms"><span class="wp-feat-i">18</span><div><b>المظهر</b><p>ثلاثة خطوط وثلاث ثيمات ألوان، ووضع نهاري أو ليلي أو حسب الجهاز.</p></div></div></div></section>
+<section class="wp-sec wp-rev"><h2>بيانات التطبيق</h2><dl class="wp-data">
+<div><dt>الإصدار</dt><dd id="d-v">2.22.2</dd></div><div><dt>الحجم</dt><dd id="d-s">27.1 ميجابايت</dd></div><div><dt>تاريخ التحديث</dt><dd id="d-d">2 ديسمبر 2026</dd></div><div><dt>إصدار أندرويد المطلوب</dt><dd id="d-a">8.0 فأعلى</dd></div><div><dt>عمليات التنزيل</dt><dd>—</dd></div><div><dt>عمليات الشراء داخل التطبيق</dt><dd>لا</dd></div><div><dt>الإعلانات</dt><dd>لا</dd></div></dl></section>
+<section class="wp-clear wp-rev"><h2>بكل وضوح</h2><div class="wp-clear-g"><div><i>✓</i>مجاني بالكامل</div><div><i>✓</i>بدون إعلانات</div><div><i>✓</i>بدون اشتراكات</div><div><i>✓</i>صدقة جارية</div></div></section>
+<section class="wp-sec wp-rev"><h2>دعم التطبيق</h2><div class="wp-sup"><span>التواصل والدعم</span><em>قريبًا</em></div></section>
+<footer class="wp-foot"><svg class="wp-star" width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3"/><rect x="18" y="18" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="9" fill="currentColor"/></svg><b>وردي</b><span>رفيقك لورد القرآن والأذكار</span><small>© 2026 وردي</small></footer>
+</div>
+<script>
+(function(){
+var wp=document.getElementById('wp');wp.classList.add('wp-js');
+var notes=['أيقونات جديدة للمسبحة والنقاط والدعاء','التاريخ الهجري (أم القرى) مع إمكانية التعديل','إحصائيات الجزء والحزب والربع'];
+function fill(v){
+ var n=(v&&v.notes)||notes;var ul=document.getElementById('wn');ul.innerHTML='';
+ n.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li);});
+ if(!v)return;
+ if(v.version){['wn-v'].forEach(function(i){document.getElementById(i).textContent='الإصدار '+v.version});document.getElementById('d-v').textContent=v.version}
+ if(v.min_android)document.getElementById('d-a').textContent=v.min_android+' فأعلى';
+ if(v.size_mb)document.getElementById('d-s').textContent=v.size_mb+' ميجابايت';
+ if(v.date_ar)document.getElementById('d-d').textContent=v.date_ar;
+ if(v.download_url)document.getElementById('dl').href=v.download_url;
+ document.getElementById('meta').textContent='الإصدار '+v.version+' · مجاني · بدون إعلانات';
+}
+fill(null);
+fetch('version.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(fill).catch(function(){});
+var els=[].slice.call(wp.querySelectorAll('.wp-rev'));
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('wp-in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else els.forEach(function(e){e.classList.add('wp-in')});
+})();
+</script></body></html>
