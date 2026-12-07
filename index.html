@@ -167,7 +167,6 @@ html,body{margin:0;background:#fbf7ef}
 <div class="wp-strip" tabindex="0" aria-label="لقطات من التطبيق"><div class="wp-shot"><span>صورة 1<br><small>1080×1920</small></span></div><div class="wp-shot"><span>صورة 2<br><small>1080×1920</small></span></div><div class="wp-shot"><span>صورة 3<br><small>1080×1920</small></span></div></div>
 <p class="wp-note">تحميل مباشر لملف APK لأندرويد. إن ظهر تحذير من المتصفح أو Play Protect، اسمح بالتثبيت من هذا المتصفح مرة واحدة.</p>
 </section>
-<section class="wp-sec wp-rev"><h2>ما الجديد <small id="wn-v">الإصدار 2.22.2</small></h2><ul class="wp-list" id="wn"></ul></section>
 <section class="wp-sec"><h2 class="wp-rev">لمحة عن التطبيق</h2>
 <img src="1-wirdy-banner.png" alt="" style="width:100%;height:auto;aspect-ratio:720/330;border-radius:20px;display:block">
 <p class="wp-p wp-rev">وردي تطبيق مجاني يلزمك بورد القرآن اليومي: في وقت وردك يحجب التطبيقات المشتتة ويفتح لك المصحف الذي تختاره.</p>
@@ -184,10 +183,10 @@ html,body{margin:0;background:#fbf7ef}
 var wp=document.getElementById('wp');wp.classList.add('wp-js');
 var notes=['أيقونات جديدة للمسبحة والنقاط والدعاء','التاريخ الهجري (أم القرى) مع إمكانية التعديل','إحصائيات الجزء والحزب والربع'];
 function fill(v){
- var n=(v&&v.notes)||notes;var ul=document.getElementById('wn');ul.innerHTML='';
- n.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li);});
+ var n=(v&&v.notes)||notes;var ul=document.getElementById('wn');
+ if(ul){ul.innerHTML='';n.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li);});}
  if(!v)return;
- if(v.version){['wn-v'].forEach(function(i){document.getElementById(i).textContent='الإصدار '+v.version});document.getElementById('d-v').textContent=v.version}
+ if(v.version){document.getElementById('d-v').textContent=v.version}
  if(v.min_android)document.getElementById('d-a').textContent=v.min_android+' فأعلى';
  if(v.size_mb)document.getElementById('d-s').textContent=v.size_mb+' ميجابايت';
  if(v.date_ar)document.getElementById('d-d').textContent=v.date_ar;
