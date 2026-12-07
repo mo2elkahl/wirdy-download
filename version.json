@@ -1,17 +1,18 @@
 {
-  "version": "2.22.8",
-  "build": 65,
+  "version": "2.22.9",
+  "build": 66,
   "date": "2026-12-07",
   "date_ar": "7 ديسمبر 2026",
   "size_mb": "22.0",
-  "size_bytes": 23080524,
+  "size_bytes": 23092737,
   "min_android": "8.0",
-  "sha256": "6b3b22a8b26123cbdf7dd92b2ffd7cee2c2ed2051e1901995ecfb40ababfd8e4",
+  "sha256": "85abad5de685464f6c2b22a269a40f6aa9bfc582a010f9b2ca6b0a10c99bad78",
   "notes": [
-    "الجرس بقى في الإعدادات",
-    "مسح أي تنبيه بزرار",
-    "الإشعارات بتبدأ فاضية",
-    "إصلاح فلو التحديث"
+    "الإشعارات (الجرس) في أول الإعدادات",
+    "قسم الحساب: الاسم والنسخ السحابي وتصفير الإحصائيات",
+    "تصفير الإحصائيات بيطلب كتابة كلمة مسح للتأكيد",
+    "أيقونة واتساب الأصلية في تواصل معنا",
+    "إعدادات أبسط وأنضف"
   ],
-  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.22.8/wirdy-2.22.8.apk"
+  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.22.9/wirdy-2.22.9.apk"
 }
