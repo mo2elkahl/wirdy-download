@@ -1,16 +1,17 @@
 {
-  "version": "2.22.7",
-  "build": 64,
-  "date": "2026-12-06",
-  "date_ar": "6 ديسمبر 2026",
+  "version": "2.22.8",
+  "build": 65,
+  "date": "2026-12-07",
+  "date_ar": "7 ديسمبر 2026",
   "size_mb": "22.0",
-  "size_bytes": 23080472,
+  "size_bytes": 23080524,
   "min_android": "8.0",
-  "sha256": "d18b2ac848b01d817da4f35dab6bffb777907940046177f6aad3cc50aa6441bd",
+  "sha256": "6b3b22a8b26123cbdf7dd92b2ffd7cee2c2ed2051e1901995ecfb40ababfd8e4",
   "notes": [
-    "جرس إشعارات في الشاشة الرئيسية مع نقطة لما في جديد",
-    "شاشة «الإشعارات» بكل التنبيهات",
-    "الترحيب بقى في سطر واحد مهما كان الاسم"
+    "الجرس بقى في الإعدادات",
+    "مسح أي تنبيه بزرار",
+    "الإشعارات بتبدأ فاضية",
+    "إصلاح فلو التحديث"
   ],
-  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.22.7/wirdy-2.22.7.apk"
+  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.22.8/wirdy-2.22.8.apk"
 }
