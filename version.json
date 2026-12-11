@@ -1,17 +1,14 @@
 {
-  "version": "2.23.2",
-  "build": 69,
-  "date": "2026-12-08",
-  "date_ar": "8 ديسمبر 2026",
+  "version": "2.23.4",
+  "build": 71,
+  "date": "2026-12-11",
+  "date_ar": "11 ديسمبر 2026",
   "size_mb": "22.0",
-  "size_bytes": 23092769,
+  "size_bytes": 23092486,
   "min_android": "8.0",
-  "sha256": "f1131ce6263cd99982a85351a2eeecde33be06f93e5c7489d8509dc84f3b1561",
+  "sha256": "51561e8ab0b3f340dd2fb7e65e3de2db22d642a6c351f8ea2526b0968d5a895d",
   "notes": [
-    "رصيد واحد: نقط الأوسمة المستلمة بقت بتدفع تأجيل ورد القرآن",
-    "نافذة التأجيل بتعرض رصيد نقطك كلها وبتخصم منها (دقيقة = نقطة)",
-    "رصيدك القديم من القراءة اتحسب جوه نفس الرصيد، مضاعش",
-    "نص شاشة التسبيح اتحدّث عشان يوضح الفرق"
+    "الإصدار 2.23.4: تحسينات في الأمان واستقرار التطبيق، وإرسال الشكاوى والمقترحات أصبح أكثر موثوقية."
   ],
-  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.23.2/wirdy-2.23.2.apk"
+  "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.23.4/wirdy-2.23.4.apk"
 }
