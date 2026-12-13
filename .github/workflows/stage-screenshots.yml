@@ -13,8 +13,9 @@ jobs:
           cat > /tmp/opt.py <<'PY'
           from PIL import Image
           for i in range(1, 6):
-              im = Image.open(f"{i}.png").convert("RGB").resize((720, 1280), Image.LANCZOS)
-              im.save(f"shot-{i}.webp", "WEBP", quality=82, method=6)
+              src = Image.open(f"{i}.png").convert("RGB")
+              src.save(f"shot-{i}.webp", "WEBP", quality=90, method=6)
+              src.resize((720, 1280), Image.LANCZOS).save(f"shot-{i}-720.webp", "WEBP", quality=88, method=6)
               print("wrote", i)
           PY
           python3 /tmp/opt.py
@@ -25,5 +26,5 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           rm -f .github/workflows/stage-screenshots.yml
           git add -A
-          git commit -m "Add optimised screenshots, remove staging workflow [skip ci]"
+          git commit -m "Add 1080 and 720 WebP screenshots, remove staging workflow [skip ci]"
           git push
