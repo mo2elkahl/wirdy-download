@@ -44,8 +44,6 @@ html,body{margin:0;background:#fbf7ef}
 .wp h2 { margin:0 0 14px; font-size:20px; color:var(--g1); display:flex; align-items:baseline; gap:10px; }
 .wp h2:before { content:""; width:9px; height:9px; background:var(--gold); transform:rotate(45deg); flex:none; align-self:center; }
 .wp h2 small { font-size:12.5px; color:#7a7468; font-weight:400; margin-inline-start:auto; }
-.wp-dl-count { display:none; margin:6px 0 0; font-size:13px; font-weight:600; color:var(--gold); letter-spacing:.2px; }
-.wp-dl-count.on { display:block; }
 .wp-strip { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; scrollbar-width:none; margin:0; padding:0 0 6px; scroll-behavior:smooth; }
 .wp-strip::-webkit-scrollbar { display:none; height:0; }
 .wp-shot { flex:0 0 76%; max-width:76%; aspect-ratio:9/16; scroll-snap-align:center; border-radius:24px; background:#e6eee8; display:block; object-fit:cover; border:2px solid var(--gold); }
@@ -103,7 +101,6 @@ html,body{margin:0;background:#fbf7ef}
 <p class="wp-sub">يحجب المشتتات وقت وِردك، ويفتح لك المصحف الذي تختاره.</p>
 <a class="wp-btn" id="dl" href="https://github.com/mo2elkahl/wirdy-download/releases/download/v2.23.7/wirdy-2.23.7.apk"><span class="wp-btn-i">↓</span> تنزيل للأندرويد</a>
 <p class="wp-meta" id="meta">الإصدار 2.23.7 · مجاني · بدون إعلانات</p>
-<p class="wp-dl-count" id="dlcount" aria-live="polite"></p>
 </section>
 <section class="wp-sec wp-rev">
 <div class="wp-strip" aria-label="لقطات من التطبيق"><img class="wp-shot" src="1.png" alt="" loading="lazy"><img class="wp-shot" src="2.png" alt="" loading="lazy"><img class="wp-shot" src="3.png" alt="" loading="lazy"><img class="wp-shot" src="4.png" alt="" loading="lazy"><img class="wp-shot" src="5.png" alt="" loading="lazy"></div>
@@ -145,14 +142,12 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 </script><script>
 (function(){var st=document.querySelector('.wp-strip');if(!st)return;var rtl=getComputedStyle(st).direction==='rtl';st.addEventListener('wheel',function(e){if(Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;if(st.scrollWidth-st.clientWidth<=0)return;e.preventDefault();st.scrollBy({left:(rtl?-1:1)*e.deltaY,behavior:'auto'});},{passive:false});})();
 </script><script>
-(function(){var el=document.getElementById('dlcount');var cell=document.getElementById('d-dl');
+(function(){var cell=document.getElementById('d-dl');if(!cell)return;
 fetch('https://api.github.com/repos/mo2elkahl/wirdy-download/releases?per_page=100',{cache:'no-store'})
 .then(function(r){if(!r.ok)throw 0;return r.json()})
 .then(function(rel){if(!Array.isArray(rel))return;var t=0;
 rel.forEach(function(x){(x.assets||[]).forEach(function(a){if(/\.apk$/i.test(a.name||''))t+=(a.download_count||0);});});
-if(t<=0)return;var txt='\u2066+'+t+'\u2069';
-if(el){el.textContent=txt;el.classList.add('on');}
-if(cell){cell.textContent=txt;}}).catch(function(){});})();
+if(t<=0)return;cell.textContent='\u2066+'+t+'\u2069';}).catch(function(){});})();
 </script></body></html>
 
 
