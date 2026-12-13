@@ -150,7 +150,7 @@ fetch('https://api.github.com/repos/mo2elkahl/wirdy-download/releases?per_page=1
 .then(function(r){if(!r.ok)throw 0;return r.json()})
 .then(function(rel){if(!Array.isArray(rel))return;var t=0;
 rel.forEach(function(x){(x.assets||[]).forEach(function(a){if(/\.apk$/i.test(a.name||''))t+=(a.download_count||0);});});
-if(t<=0)return;var txt=t+' تحميل';
+if(t<=0)return;var txt='+'+t;
 if(el){el.textContent=txt;el.classList.add('on');}
 if(cell){cell.textContent=txt;}}).catch(function(){});})();
 </script></body></html>
