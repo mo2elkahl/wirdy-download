@@ -1,0 +1,33 @@
+name: publish-apk
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the APK from the build export branch
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch apk-export-181 https://github.com/mo2elkahl/wirdy.git export
+          cd export
+          cat part-* > /tmp/app.b64
+          base64 -d /tmp/app.b64 > /tmp/app.apk
+          echo "$(cat sha256.txt)  /tmp/app.apk" | sha256sum -c -
+          ls -l /tmp/app.apk
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cp /tmp/app.apk /tmp/wirdy-2.23.12.apk
+          gh release create v2.23.12 /tmp/wirdy-2.23.12.apk --repo mo2elkahl/wirdy-download --title v2.23.12 --notes ""
+      - name: Remove this workflow
+        run: |
+          set -euo pipefail
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git rm .github/workflows/publish-apk.yml
+          git commit -m "remove publish workflow"
+          git push
