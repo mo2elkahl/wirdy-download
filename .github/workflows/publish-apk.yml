@@ -1,0 +1,29 @@
+name: publish-apk
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Rebuild apk and verify hash
+        run: |
+          set -euo pipefail
+          cat apk216-*.b64 | base64 -d > wirdy-2.23.16.apk
+          ls -l wirdy-2.23.16.apk
+          echo "cbd20d8ca10a10190b8237182e777da95392fb0e8708d201daa13400ece06949  wirdy-2.23.16.apk" | sha256sum -c -
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v2.23.16 wirdy-2.23.16.apk --title "2.23.16" --notes ""
+      - name: Remove chunks and workflow
+        run: |
+          set -euo pipefail
+          git rm -q apk216-*.b64 p*.b64 .github/workflows/publish-apk.yml || true
+          git -c user.name=wirdy-ci -c user.email=ci@users.noreply.github.com commit -m "cleanup after 2.23.16 publish [skip ci]"
+          git push
