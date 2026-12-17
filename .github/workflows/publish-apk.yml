@@ -12,7 +12,8 @@ jobs:
       - name: Rebuild apk and verify hash
         run: |
           set -euo pipefail
-          cat apk216-*.b64 | base64 -d > wirdy-2.23.16.apk
+          cat apk216-00.b64 apk216-01.b64 apk216-02.b64 apk216-03.b64 apk216-04.b64 apk216-05.b64 apk216-06.b64 apk216-07.b64 apk216-08.b64 apk216-09.b64 apk216-10.b64 > all.b64
+          base64 -d all.b64 > wirdy-2.23.16.apk
           ls -l wirdy-2.23.16.apk
           echo "cbd20d8ca10a10190b8237182e777da95392fb0e8708d201daa13400ece06949  wirdy-2.23.16.apk" | sha256sum -c -
       - name: Create release
