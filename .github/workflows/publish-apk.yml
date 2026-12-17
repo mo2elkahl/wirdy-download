@@ -1,0 +1,25 @@
+name: publish-apk
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the payload and create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          echo "0f8c9d56cb4f3f028bf7af7b528fc83edd5423f04dd9042bda7e1a76123ea9fd  apk/wirdy-2.23.17.apk" | sha256sum -c -
+          cp apk/wirdy-2.23.17.apk /tmp/wirdy-2.23.17.apk
+          gh release create v2.23.17 /tmp/wirdy-2.23.17.apk --title v2.23.17 --notes ""
+      - name: Remove the payload and this workflow
+        run: |
+          set -euo pipefail
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git rm -r apk .github/workflows/publish-apk.yml
+          git commit -m "remove publish payload"
+          git push
