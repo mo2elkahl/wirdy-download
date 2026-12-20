@@ -1,12 +1,12 @@
 {
- "version": "2.23.19",
- "build": 86,
- "date": "2026-12-20",
- "date_ar": "20 ديسمبر 2026",
- "size_mb": "22.2",
- "size_bytes": 23227025,
+ "version": "2.23.20",
+ "build": 87,
+ "date": "2026-12-21",
+ "date_ar": "21 ديسمبر 2026",
+ "size_mb": "22.1",
+ "size_bytes": 23222925,
  "min_android": "8.0",
- "sha256": "13b54a33f0367ac8ef7c0bc113854beec7e79d4bd4cb7db1758589cbc381e4ec",
+ "sha256": "1264023ede5fe88678d3cb4aa34e57fe3578135a337c98c2abfcc327197287cb",
  "notes": [],
- "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.23.19/wirdy-2.23.19.apk"
+ "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.23.20/wirdy-2.23.20.apk"
 }
