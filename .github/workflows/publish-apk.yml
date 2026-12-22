@@ -1,0 +1,29 @@
+name: publish-apk
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          f=$(ls apk/*.apk | head -1)
+          echo "found $f"
+          sha=$(sha256sum "$f" | cut -d' ' -f1)
+          size=$(stat -c%s "$f")
+          echo "sha=$sha size=$size"
+          test "$sha" = "d358bbbfb3c5bb3f81d23c54dfc29d1b39eb183d36c2c57f6f893d1c5bc2c493"
+          test "$size" = "23227021"
+          cp "$f" /tmp/wirdy-2.23.27.apk
+          gh release create v2.23.27 /tmp/wirdy-2.23.27.apk --title "v2.23.27" --notes "" --repo "$GITHUB_REPOSITORY"
+          git rm -r apk
+          git rm .github/workflows/publish-apk.yml
+          git config user.name "wirdy-ci"
+          git config user.email "wirdy-ci@users.noreply.github.com"
+          git commit -m "remove publish payload"
+          git push
