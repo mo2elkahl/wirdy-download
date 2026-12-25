@@ -6,9 +6,19 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Create the prerelease
+      - uses: actions/checkout@v4
+      - name: Verify the staged APK
+        run: |
+          set -euo pipefail
+          f=apk/wirdy-2.23.35-build102.apk
+          echo "size $(stat -c%s "$f")"
+          test "$(stat -c%s "$f")" = "23297678"
+          echo "sha $(sha256sum "$f" | awk '{print $1}')"
+          test "$(sha256sum "$f" | awk '{print $1}')" = "7abfc50316bf0d703175b6600bbbd96ac60ca183698298344e0fccb8fda14bb2"
+      - name: Attach the asset to the prerelease
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          gh release create v2.23.35 --title "wirdy 2.23.35" --notes "" --prerelease --repo "$GITHUB_REPOSITORY"
+          gh release upload v2.23.35 apk/wirdy-2.23.35-build102.apk --clobber --repo "$GITHUB_REPOSITORY" \
+            || gh release create v2.23.35 apk/wirdy-2.23.35-build102.apk --title "wirdy 2.23.35" --notes "" --prerelease --repo "$GITHUB_REPOSITORY"
