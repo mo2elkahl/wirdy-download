@@ -1,0 +1,17 @@
+name: fixmeta4
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove the temporary workflows
+        run: |
+          git config user.name "wirdy-ci"
+          git config user.email "wirdy-ci@users.noreply.github.com"
+          git rm -q --ignore-unmatch .github/workflows/fixmeta.yml .github/workflows/fixmeta2.yml .github/workflows/fixmeta3.yml .github/workflows/fixmeta4.yml || true
+          git add -A
+          git commit -m "ci: remove temporary page-fix workflows" || echo "nothing to commit"
+          git push
