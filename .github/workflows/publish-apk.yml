@@ -1,0 +1,14 @@
+name: publish-apk
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create the prerelease
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release create v2.23.35 --title "wirdy 2.23.35" --notes "" --prerelease --repo "$GITHUB_REPOSITORY"
