@@ -1,0 +1,24 @@
+name: publish-apk
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the staged APK
+        run: |
+          set -euo pipefail
+          f=apk/wirdy-2.23.37-build104.apk
+          echo "size $(stat -c%s "$f")"
+          test "$(stat -c%s "$f")" = "23363270"
+          echo "sha $(sha256sum "$f" | awk '{print $1}')"
+          test "$(sha256sum "$f" | awk '{print $1}')" = "091ab7094ea0a9f18c6e0e39393091b711f71eddb53b2b2d69a60c7a3f3f5e25"
+      - name: Attach the asset to the prerelease
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release upload v2.23.37 apk/wirdy-2.23.37-build104.apk --clobber --repo "$GITHUB_REPOSITORY" \
+            || gh release create v2.23.37 apk/wirdy-2.23.37-build104.apk --title "wirdy 2.23.37" --notes "" --prerelease --repo "$GITHUB_REPOSITORY"
