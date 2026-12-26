@@ -1,17 +1,15 @@
 {
- "version": "2.23.37",
- "build": 104,
+ "version": "2.23.40",
+ "build": 107,
  "date": "2026-12-26",
  "date_ar": "26 ديسمبر 2026",
  "size_mb": "22.3",
  "size_bytes": 23363270,
  "min_android": "8.0",
- "sha256": "091ab7094ea0a9f18c6e0e39393091b711f71eddb53b2b2d69a60c7a3f3f5e25",
+ "sha256": "7f0d58fc1526b4efaca7cba77cd5835494bb49c60587e7efe63f234ebd107456",
  "notes": [
-  "شارك كود دعوتك: تحصل أنت وصاحبك على 50 نقطة.",
-  "نقاط وأوسمة، ورصيد منفصل للقرآن والأذكار.",
-  "سجل حركة يعرض كل ما دخل رصيدك وما خرج.",
-  "نسخ احتياطي أسرع وأصغر، وإصلاحات في الميكروفون والإشعارات."
+  "أيقونة الهدية في الأعلى لرمز الدعوة.",
+  "إصلاح النسخ السحابي: محاولات تلقائية وزر إعادة المحاولة."
  ],
- "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.23.37/wirdy-2.23.37-build104.apk"
+ "download_url": "https://github.com/mo2elkahl/wirdy-download/releases/download/v2.23.40/wirdy-2.23.40-build107.apk"
 }
